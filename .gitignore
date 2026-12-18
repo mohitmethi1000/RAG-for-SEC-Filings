@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[oc]
+.venv/
+build/
+dist/
+*.egg-info/
+
+# Secrets and local files
+.env
+.DS_Store
+*.log
+*.pdf
+
+# Generated data (rebuild with the Makefile)
+data/pdfs/
+data/parsed/
+data/rag/
+runs/
+reports/viewer.html
